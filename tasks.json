@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "Finish Python project",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Review Netflix dataset",
+        "completed": true
+    }
+]
